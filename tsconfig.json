@@ -1,0 +1,119 @@
+{
+  "compilerOptions": {
+    /* ═══════════════════════════════════════════════════════════════ */
+    /* Target and Library                                         */
+    /* ═══════════════════════════════════════════════════════════════ */
+
+    "target": "ES2020",
+    /* The JS version the code will be compiled to.
+       ES2020 supports optional chaining and nullish coalescing,
+       compatible with all modern browsers. */
+
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    /* Available APIs:
+       - ES2020 → Modern JS APIs
+       - DOM → window, document, fetch
+       - DOM.Iterable → forEach on NodeList */
+
+    "useDefineForClassFields": true,
+    /* Uses modern class fields instead of legacy assignment.
+       Important for React 18 and future decorators. */
+
+    /* ═══════════════════════════════════════════════════════════════ */
+    /* Module System                                                */
+    /* ═══════════════════════════════════════════════════════════════ */
+
+    "module": "ESNext",
+    /* Type of modules TypeScript will output.
+       ESNext → Leaves import/export as is; the bundler handles them. */
+
+    "moduleResolution": "bundler",
+    /* New in TS 5 — Designed specifically for modern bundlers (Vite, Webpack 5).
+       Supports package.json exports and conditions.
+       Better alternative to old 'node'. */
+
+    "allowImportingTsExtensions": true,
+    /* Allows direct import './file.ts'.
+       Useful for refactoring. */
+
+    "resolveJsonModule": true,
+    /* Allows import data from './data.json'.
+       Needed for i18n translations. */
+
+    /* ═══════════════════════════════════════════════════════════════ */
+    /* JSX Settings                                                 */
+    /* ═══════════════════════════════════════════════════════════════ */
+
+    "jsx": "react-jsx",
+    /* React 17+ JSX transform (no need to import React in every file).
+       This is the modern default. */
+
+    "isolatedModules": true,
+    /* Each file must be able to compile independently.
+       Very important for bundlers as they compile in parallel. */
+
+    "noEmit": true,
+    /* TypeScript won't output JS files;
+       the bundler will do that. */
+
+    /* ═══════════════════════════════════════════════════════════════ */
+    /* Strictness — Type Strictness                                */
+    /* ═══════════════════════════════════════════════════════════════ */
+
+    "strict": true,
+    /* Enables all strict flags at once:
+       strictNullChecks, noImplicitAny, strictFunctionTypes... */
+
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    /* Error on unused variables and parameters;
+       keeps code clean. */
+
+    "noFallthroughCasesInSwitch": true,
+    /* Requires break or return in each case;
+       prevents common bugs. */
+
+    /* ═══════════════════════════════════════════════════════════════ */
+    /* Path Aliases — Core of the Experience                         */
+    /* ═══════════════════════════════════════════════════════════════ */
+
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@components/*": ["src/components/*"],
+      "@pages/*": ["src/pages/*"],
+      "@hooks/*": ["src/hooks/*"],
+      "@store/*": ["src/store/*"],
+      "@api/*": ["src/api/*"],
+      "@utils/*": ["src/utils/*"],
+      "@types/*": ["src/types/*"]
+    },
+    /* These aliases work only in TypeScript;
+       must be repeated in each bundler config (Webpack/Vite/Rollup).
+       Important lesson — TS resolves types but not runtime imports. */
+
+    /* ═══════════════════════════════════════════════════════════════ */
+    /* Helpers                                                         */
+    /* ═══════════════════════════════════════════════════════════════ */
+
+    "skipLibCheck": true,
+    /* Doesn't check types in node_modules;
+       saves a lot of time in type-checking. */
+
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    /* Allows:
+       import React from 'react'
+       instead of:
+       import * as React from 'react'
+       
+       Handles CommonJS modules smoothly. */
+
+    "forceConsistentCasingInFileNames": true
+    /* import './Button' won't work if the file is named 'button'.
+       Important on Mac (case-insensitive) to avoid issues on Linux. */
+  },
+
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}

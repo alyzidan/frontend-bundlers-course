@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-webpack
+dist-vite
+dist-rollup
+.DS_Store
+*.log
+.env
+.env.local
+.vite
+.cache
+stats.json
