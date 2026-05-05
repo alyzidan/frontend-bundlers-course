@@ -2,17 +2,15 @@
   "name": "analytics-dashboard",
   "version": "1.0.0",
   "private": true,
+  "description": "Master the Power of Web Bundlers: A Comprehensive Course on Webpack, Vite, Rollup, and Beyond. Unlock advanced techniques for optimizing, bundling, and deploying modern web applications. From code splitting to performance tuning, transform your development workflow and build lightning-fast apps.",
   "type": "module",
-  
   "scripts": {
     "type-check": "tsc --noEmit"
   },
-  
   "dependencies": {
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
-  
   "devDependencies": {
     "@types/react": "^18.3.0",
     "@types/react-dom": "^18.3.0",
