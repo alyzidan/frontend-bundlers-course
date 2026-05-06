@@ -5,15 +5,34 @@
   "description": "Master the Power of Web Bundlers: A Comprehensive Course on Webpack, Vite, Rollup, and Beyond. Unlock advanced techniques for optimizing, bundling, and deploying modern web applications. From code splitting to performance tuning, transform your development workflow and build lightning-fast apps.",
   "type": "module",
   "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
+    "@types/date-fns": "^2.5.3",
+    "clsx": "^2.1.1",
+    "d3": "^7.9.0",
+    "date-fns": "^4.1.0",
+    "framer-motion": "^12.38.0",
+    "lodash": "^4.18.1",
+    "lodash-es": "^4.18.1",
+    "lucide-react": "^1.14.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "recharts": "^3.8.1",
+    "tailwind-merge": "^3.5.0"
   },
   "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/lodash": "^4.17.24",
+    "@types/lodash-es": "^4.17.12",
     "@types/react": "^18.3.0",
     "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.14",
+    "tailwindcss": "^3.4.19",
     "typescript": "^5.4.5"
   }
 }

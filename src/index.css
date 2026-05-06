@@ -1,0 +1,11 @@
+/* ═══════════════════════════════════════════════════════════
+   Tailwind directives — all bundlers handle them differently
+   ═══════════════════════════════════════════════════════════ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* arabic font default */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
